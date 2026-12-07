@@ -1,5 +1,16 @@
-#contenedor{
+#contenedor {
     align-items: center;
     justify-content: center;
     display: flex;
+}
+
+ul {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    font-size: 30px;
+
 }
