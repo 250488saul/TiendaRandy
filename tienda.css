@@ -14,3 +14,14 @@ ul {
     font-size: 30px;
 
 }
+
+#contenedor2 {
+
+    background-color: aquamarine;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 40px;
+    font-size: 10px;
+}
+
